@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+crewai
+openai
+python-dotenv
+requests
+sqlalchemy
+playwright
+beautifulsoup4

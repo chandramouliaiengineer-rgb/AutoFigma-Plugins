@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - ./backend/builds:/builds
+    env_file:
+      - ./backend/.env
+  node:
+    image: node:20-slim
+    working_dir: /build
+    volumes:
+      - ./backend/builds:/builds
+    command: tail -f /dev/null
